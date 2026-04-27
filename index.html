@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Ивлев Павел Александрович</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #34495e;
+            --accent: #2f80ed;
+            --bg: #f7f9fb;
+            --text: #2d3436;
+            --muted: #7f8c8d;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 36px 18px;
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+            font-size: 15px;
+            line-height: 1.55;
+            color: var(--text);
+            background: #e9edf2;
+        }
+        .container {
+            max-width: 1150px;
+            margin: 0 auto;
+            background: #fff;
+            display: flex;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 8px 28px rgba(0,0,0,0.10);
+        }
+        .sidebar {
+            width: 320px;
+            padding: 34px 30px;
+            background: var(--primary);
+            color: #ecf0f1;
+            flex-shrink: 0;
+        }
+        .main {
+            padding: 42px 46px;
+            flex: 1;
+        }
+        h1 {
+            margin: 0;
+            font-size: 34px;
+            line-height: 1.2;
+            color: var(--primary);
+        }
+        .role {
+            margin-top: 8px;
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--accent);
+        }
+        .subtitle {
+            margin-top: 8px;
+            color: var(--secondary);
+            font-size: 14px;
+        }
+        .salary {
+            margin-top: 14px;
+            display: inline-block;
+            background: #ecf1f6;
+            color: #2f3b4a;
+            font-weight: 600;
+            font-size: 14px;
+            padding: 6px 12px;
+            border-radius: 6px;
+        }
+        h2 {
+            margin: 30px 0 14px;
+            font-size: 21px;
+            color: var(--primary);
+            border-bottom: 2px solid #edf1f5;
+            padding-bottom: 7px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        h3 {
+            margin: 24px 0 10px;
+            font-size: 16px;
+            color: #fff;
+            border-bottom: 1px solid rgba(255,255,255,0.14);
+            padding-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+        }
+        p { margin: 0 0 12px; }
+        .job { margin-bottom: 26px; }
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 10px;
+            margin-bottom: 5px;
+        }
+        .job-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        .job-date {
+            white-space: nowrap;
+            color: var(--muted);
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .company {
+            color: var(--secondary);
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .list {
+            margin: 0;
+            padding-left: 20px;
+        }
+        .list li { margin-bottom: 8px; }
+
+        .contact {
+            margin-bottom: 10px;
+            font-size: 14px;
+            word-break: break-word;
+        }
+
+        .skill-group { margin-bottom: 16px; }
+        .skill-title {
+            color: #9fd3ff;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .tag {
+            background: rgba(255,255,255,0.12);
+            color: #f1f5f7;
+            border-radius: 4px;
+            padding: 4px 8px;
+            font-size: 12px;
+        }
+
+        .muted { color: var(--muted); }
+        .small { font-size: 13px; }
+
+        @media (max-width: 940px) {
+            .container { flex-direction: column; }
+            .sidebar { width: 100%; }
+            .main { padding: 32px 26px; }
+            .job-header { flex-direction: column; align-items: flex-start; }
+            .job-date { white-space: normal; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <aside class="sidebar">
+        <h3>Контакты</h3>
+        <div class="contact">г. Рязань (удалённо / гибрид)</div>
+        <div class="contact">+7 (952) 122-09-99</div>
+        <div class="contact">pavel.ivlev.ib@yandex.ru</div>
+
+        <h3>Ключевые навыки</h3>
+
+        <div class="skill-group">
+            <div class="skill-title">Инфраструктура и СКЗИ</div>
+            <div class="tags">
+                <span class="tag">ViPNet 4</span>
+                <span class="tag">Континент</span>
+                <span class="tag">PKI/УЦ</span>
+                <span class="tag">Astra Linux SE</span>
+                <span class="tag">Kaspersky Security Center</span>
+                <span class="tag">R-Vision IRP</span>
+                <span class="tag">BI.ZONE GRC</span>
+                <span class="tag">Splunk</span>
+                <span class="tag">ELK</span>
+            </div>
+        </div>
+
+        <div class="skill-group">
+            <div class="skill-title">Автоматизация и AI в ИБ</div>
+            <div class="tags">
+                <span class="tag">Bash</span>
+                <span class="tag">Python</span>
+                <span class="tag">Git</span>
+                <span class="tag">Docker</span>
+                <span class="tag">AI-агенты</span>
+            </div>
+        </div>
+
+        <h3>Языки</h3>
+        <div class="contact"><strong>Русский:</strong> родной</div>
+        <div class="contact"><strong>Английский:</strong> B1 (тех. документация)</div>
+
+        <h3>Дополнительно</h3>
+        <div class="contact small">Готовность к профильным сертификациям</div>
+    </aside>
+
+    <main class="main">
+        <header>
+            <h1>Ивлев Павел Александрович</h1>
+            <div class="role">Специалист по информационной безопасности</div>
+
+        </header>
+
+        <section>
+            <h2>Обо мне</h2>
+            <p>Специалист по информационной безопасности с опытом более 10 лет в государственном секторе и системной интеграции. Практический опыт включает эксплуатацию защищённой инфраструктуры, администрирование СКЗИ, сопровождение реагирования на инциденты, анализ событий ИБ и журналов (ОС/СЗИ/сетевое оборудование).</p>
+            <p>Основной фокус — внедрение и сопровождение средств защиты информации, обеспечение стабильной работы защищённой инфраструктуры и повышение уровня защищённости систем.</p>
+            <p>Дополнительно развиваю навыки анализа защищённости на учебных стендах THM и применение AI-агентных решений для автоматизации рутинных задач в ИБ. Имею практический опыт настройки и hardening Linux-систем (Debian, Red Hat/CentOS), а также macOS и Android.</p>
+        </section>
+
+        <section>
+            <h2>Опыт работы</h2>
+
+            <div class="job">
+                <div class="job-header">
+                    <div class="job-title">Заместитель начальника отдела информационной безопасности</div>
+                    <div class="job-date">09.2019 — н.в.</div>
+                </div>
+                <div class="company">Государственная структура, г. Рязань</div>
+                <ul class="list">
+                    <li>Обеспечивал эксплуатацию распределённой защищённой инфраструктуры на базе ViPNet 4 и «Континент», администрировал защищённые каналы связи и межсетевое взаимодействие в среде 3000+ узлов.</li>
+                    <li>Организовал перевод рабочих станций на Astra Linux SE в рамках импортозамещения, настраивал параметры безопасной эксплуатации, разграничение прав доступа и стандартные процедуры администрирования.</li>
+                    <li>Сопровождал инциденты ИБ в R-Vision IRP: проводил первичную классификацию, координировал реагирование, документировал результаты и контролировал прохождение материалов до финального закрытия.</li>
+                    <li>Поддерживал актуальность учёта активов (АРМ и СКЗИ) в BI.ZONE GRC, контролировал корректность данных и статусов, участвовал в аттестационных и контрольных мероприятиях.</li>
+                    <li>Администрировал PKI/УЦ: управлял жизненным циклом сертификатов ЭП, участвовал во внедрении биометрической аутентификации в информационных системах.</li>
+                    <li>Внедрил и администрировал Kaspersky Security Center: разворачивал сервер управления, интегрировал его в иерархию, настраивал политики безопасности и централизованное управление задачами, обновлениями и состоянием конечных точек.</li>
+                    <li>Готовил документацию и отчётные материалы по мерам защиты информации для аудитов ФСТЭК/ФСБ, сопровождал проверки и устранял замечания в зоне ответственности подразделения.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div class="job-title">Инженер отдела системной интеграции</div>
+                    <div class="job-date">11.2011 — 09.2019</div>
+                </div>
+                <div class="company">АО «ЦентрИнформ», г. Рязань</div>
+                <ul class="list">
+                    <li>Развёртывание и сопровождение защищённых сетей ViPNet в региональных инфраструктурах госзаказчиков.</li>
+                    <li>Администрирование серверной инфраструктуры (Windows/Linux), поддержка рабочих мест и терминальных станций.</li>
+                    <li>Участие в выездных проектах по настройке СКЗИ и обучению пользователей.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Практика и учебные проекты по ИБ</h2>
+            <ul class="list">
+                <li><strong>TryHackMe (учебные лаборатории и CTF-задачи):</strong> веб-безопасность (OWASP Top 10), базовая сетевая разведка, основы повышения привилегий; практическая работа с инструментами: Burp Suite, Nmap, Metasploit Framework, SQLmap, Wireshark, Splunk, ELK.</li>
+                <li><strong>Исследование автоматизации задач ИБ с применением AI‑агентов:</strong> практическая отработка оркестрации AI‑агентов в изолированной среде на VPS для автоматизации задач пентеста и аудита ИБ.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Образование</h2>
+            <div class="job">
+                <div class="job-header">
+                    <div class="job-title">Рязанский государственный радиотехнический университет (РГРТУ)</div>
+                    <div class="job-date">2006 — 2011</div>
+                </div>
+                <ul class="list">
+                    <li>Инженер, «Вычислительные машины, комплексы, системы и сети».</li>
+                    <li>Экономист-менеджер (второе высшее), «Управление на предприятии и в машиностроении».</li>
+                </ul>
+            </div>
+            <div class="job">
+                <div class="job-title">Учебный центр «ИнфоТеКС»</div>
+                <ul class="list">
+                    <li>Администрирование защищённой сети ViPNet 4.</li>
+                </ul>
+            </div>
+        </section>
+</main>
+</div>
+
+</body>
+</html>
